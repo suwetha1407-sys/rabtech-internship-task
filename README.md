@@ -1,26 +1,59 @@
-# Rabtech-internship-task
-Website Accessibility Audit and Project Architecture
+# RabTech Internship Task 2
 
-## Project Overview
-This project focuses on website accessibility auditing and software project architecture.
+## Website Accessibility Audit and Project Architecture
 
-## Audit Target
-Tamil Nadu e-Sevai Portal 
-https://tnesevai.tn.gov.in/
+### Project Overview
 
-## Project Structure
--Client: Frontend files
--server: Backend-related files
--docs: Audit reports and documentation
--tests: Testing and validation
+This project focuses on evaluating the accessibility, performance, best practices and SEO of a public-facing website. It also demonstrates a structured software project architecture.
 
-## Technologies
+### Audit Target
+
+**Tamil Nadu e-Sevai Portal**
+
+Website: https://tnesevai.tn.gov.in/
+
+### Project Structure
+
+```text
+Rabtech-internship-task/
+├── client/
+├── server/
+├── docs/
+├── tests/
+├── screenshots/
+├── README.md
+└── audit reports and supporting files
+```
+
+### Technologies and Tools
+
 - HTML
 - CSS
 - JavaScript
 - Google Lighthouse
+- Chrome Developer Tools
 - GitHub
 
-## Current Status
-Project structure created.
-Accessibility audit observations collected
+### Audit Activities
+
+- Website accessibility evaluation
+- Lighthouse performance analysis
+- SEO and best-practices evaluation
+- Keyboard navigation testing
+- Network and page-load observations
+- Identification of accessibility and usability issues
+- Recommendations for improvement
+
+### Audit Documentation
+
+The repository includes audit reports, testing records, screenshots, issue documentation and recommendations.
+
+### Project Status
+
+**Completed:** Website audit activities, testing and documentation preparation.
+
+The findings and recommendations are documented in this repository.
+
+### Conclusion
+
+This project provided practical experience in website auditing, accessibility evaluation, performance analysis, testing and software project organisation as part of the RabTech Academy internship.
